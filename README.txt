@@ -1,13 +1,2 @@
-LIFE QUEST / SHOPPING MEMO v0.1
-PC確認: 別添 Shopping_Memo_preview.html を保存し、ブラウザで開く。
-公開: このZIPを展開し、index.html と app.js 等6ファイルを同じ公開フォルダに置く。GitHub Pages等のHTTPS静的ホスティングを利用。
-iPhone: Safariで公開URLを開き、共有→ホーム画面に追加。Android: Chromeのメニューからホーム画面に追加またはインストール。
-データは端末・ブラウザのローカルストレージに保存。PC試用データは自動同期されない。設定のバックアップで移行可能。ブラウザデータ削除時は消える場合がある。
-初回オンライン読み込みでサービスワーカーを登録し、オフライン用キャッシュを作る。実機確認は未実施。
-通知・AI接続・同期は未実装。達成コメントは定型文。
-
-Ver.0.2.1: 表示設定・6テーマ・自由配色・保存テーマ。旧データ形式を維持。公開前に個人的な初期商品名を確認してください。
-
-Ver.0.2.1: 設定から前の画面へ戻るボタン、Zen Maru Gothicの選択を追加。Webフォントは初回オンライン取得、PWAでは取得済みデータをキャッシュ。未取得時は端末書体にフォールバック。
-
-Ver.0.3: 買い物チェック画面とリスト作成画面を分離。購入済みはCLEARED、全品完了はCOMPLETE。保存キーは従来通り。
+Replace the existing icon-192.png and icon-512.png in your shopping-memo repository with these files.
+Then commit and refresh/re-add the app on your device if needed.
